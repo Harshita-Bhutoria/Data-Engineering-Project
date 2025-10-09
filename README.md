@@ -8,7 +8,6 @@ The goal was to design and implement a **complete data warehouse** from scratch 
 ## 📽️ Reference Video
 
 Original Tutorial by **Data with Baraa**:  
-[![Watch on YouTube](https://img.youtube.com/vi/9GVqKuTVANE/0.jpg)](https://www.youtube.com/watch?v=9GVqKuTVANE)  
 👉 [Watch the full video here](https://www.youtube.com/watch?v=9GVqKuTVANE)
 
 ---
@@ -22,17 +21,6 @@ This project demonstrates how to:
 - Create **fact and dimension tables**
 - Implement a real-world **ETL flow** from raw to curated data
 - Use **Git** for version control and documentation
-
----
-
-## 🧱 Project Structure
-
-/ (root)
-├── /sql/ → All SQL scripts (DDL, DML, ETL)
-├── /docs/ → Data flow diagrams & architecture
-├── /data/ → Sample or mock datasets
-├── /notebooks/ → SQL queries / exploration notes
-└── README.md
 
 ---
 
